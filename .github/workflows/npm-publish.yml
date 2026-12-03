@@ -64,7 +64,7 @@ permissions: {}
 
 jobs:
   publish:
-    uses: netresearch/.github/.github/workflows/node-release.yml@main
+    uses: lufox-digital/.github/.github/workflows/node-release.yml@main
     permissions:
       contents: write
       id-token: write
