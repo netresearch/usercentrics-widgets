@@ -17,9 +17,9 @@
   },
   "author": [
     {
-      "name": "Sebastian Koschel - Netresearch",
-      "email": "sebastian.koschel@netresearch.de",
-      "url": "https://www.netresearch.de"
+      "name": "Sebastian Koschel - Lufox",
+      "email": "sebastian.koschel@lufox.de",
+      "url": "https://www.lufox.de/"
     },
     {
       "name": "Philipp Schmiedel",
@@ -29,7 +29,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/netresearch/usercentrics-widgets.git"
+    "url": "https://github.com/lufox-digital/usercentrics-widgets.git"
   },
   "devDependencies": {
     "@babel/core": "^7.29.7",
@@ -44,9 +44,9 @@
     "rollup-plugin-polyfill": "^4.2.0"
   },
   "bugs": {
-    "url": "https://github.com/netresearch/usercentrics-widgets/issues"
+    "url": "https://github.com/lufox-digital/usercentrics-widgets/issues"
   },
-  "homepage": "https://github.com/netresearch/usercentrics-widgets#readme",
+  "homepage": "https://github.com/lufox-digital/usercentrics-widgets#readme",
   "main": "rollup.config.js",
   "keywords": [
     "usercentrics"

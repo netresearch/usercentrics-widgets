@@ -2,9 +2,9 @@
 
 ## Reporting a vulnerability
 
-Report privately through GitHub's [security advisory form](https://github.com/netresearch/usercentrics-widgets/security/advisories/new). Please do not open a public issue for a vulnerability.
+Report privately through GitHub's [security advisory form](https://github.com/lufox-digital/usercentrics-widgets/security/advisories/new). Please do not open a public issue for a vulnerability.
 
-If you cannot use that form, write to security@netresearch.de and name this repository in the subject.
+If you cannot use that form, write to security@lufox.de and name this repository in the subject.
 
 Include what you have: the affected version, the markup or configuration that triggers it, and what you observed. A proof of concept is welcome but not required to report.
 
