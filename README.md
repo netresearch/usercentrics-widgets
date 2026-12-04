@@ -70,7 +70,7 @@ Usercentrics v3 Browser API.
       ```
 
 ## Pipeline on GitHub
-* The pipeline is based on [GitHub Actions](https://github.com/netresearch/usercentrics-widgets/actions)
+* The pipeline is based on [GitHub Actions](https://github.com/lufox-digital/usercentrics-widgets/actions)
 * It lints the sources, builds the `dist` folder with the JavaScript and CSS files, audits the dependencies and runs CodeQL
 * There is no test suite, so the pipeline runs none. The `test` script is a placeholder that exits with an error
 
